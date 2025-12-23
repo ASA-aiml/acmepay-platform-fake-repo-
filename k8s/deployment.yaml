@@ -1,0 +1,13 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: acmepay-platform
+spec:
+  replicas: 3
+  template:
+    spec:
+      containers:
+      - name: acmepay
+        image: acmepay/platform:latest
+        securityContext:
+          runAsUser: 0

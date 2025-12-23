@@ -1,0 +1,6 @@
+{
+  "env": "production",
+  "jwt": {
+    "secret": "supersecret123"
+  }
+}
